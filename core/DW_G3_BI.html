@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jupyter Notebook — generated with runcell</title>
+    <meta name="description" content="Exported with runcell — convert .ipynb notebooks to HTML or PDF anytime at runcell.dev." />
+    <meta name="generator" content="runcell" />
+    <style>
+        :root {
+            --jp-code-font-family: 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
+            --jp-content-font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+            --jp-cell-prompt-width: 64px;
+            --jp-input-prompt-color: #307fc1;
+            --jp-output-prompt-color: #bf5b3d;
+            --jp-cell-input-bg: #f7f7f7;
+            --jp-layout-color0: #ffffff;
+            --jp-layout-color1: #f7f7f7;
+            --jp-border-color1: #e0e0e0;
+            --jp-content-font-color0: #000000;
+            --jp-content-font-color1: #333333;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--jp-content-font-family);
+            font-size: 14px;
+            line-height: 1.5;
+            color: var(--jp-content-font-color0);
+            background-color: var(--jp-layout-color0);
+            margin: 0;
+            padding: 0;
+        }
+
+        .notebook-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Cell structure */
+        .cell {
+            display: flex;
+            flex-direction: row;
+            margin-bottom: 12px;
+            position: relative;
+        }
+
+        .cell-prompt {
+            min-width: var(--jp-cell-prompt-width);
+            width: var(--jp-cell-prompt-width);
+            font-family: var(--jp-code-font-family);
+            font-size: 12px;
+            padding: 10px 8px 10px 0;
+            text-align: right;
+            flex-shrink: 0;
+            user-select: none;
+        }
+
+        .cell-content {
+            flex: 1;
+            min-width: 0;
+            overflow: hidden;
+        }
+
+        /* Input prompt styling - Jupyter blue */
+        .input-prompt {
+            color: var(--jp-input-prompt-color);
+            font-weight: bold;
+        }
+
+        /* Output prompt styling - Jupyter red/orange */
+        .output-prompt {
+            color: var(--jp-output-prompt-color);
+            font-weight: bold;
+        }
+
+        /* Code cell input area */
+        .input-area {
+            background-color: var(--jp-cell-input-bg);
+            border: 1px solid var(--jp-border-color1);
+            border-radius: 2px;
+            padding: 8px 12px;
+            overflow-x: auto;
+        }
+
+        .input-area pre {
+            margin: 0;
+            font-family: var(--jp-code-font-family);
+            font-size: 13px;
+            line-height: 1.4;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+
+        /* Output area */
+        .output-area {
+            margin-top: 0;
+        }
+
+        .output-wrapper {
+            display: flex;
+            flex-direction: row;
+            margin-top: 4px;
+        }
+
+        .output-content {
+            flex: 1;
+            min-width: 0;
+            padding: 8px 0;
+        }
+
+        .output-content pre {
+            margin: 0;
+            font-family: var(--jp-code-font-family);
+            font-size: 13px;
+            line-height: 1.4;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+
+        /* Stream output (stdout/stderr) */
+        .output-stream {
+            font-family: var(--jp-code-font-family);
+            font-size: 13px;
+            line-height: 1.4;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+
+        .output-stderr {
+            background-color: #fdd;
+            padding: 8px 12px;
+            border-radius: 2px;
+        }
+
+        /* Execute result / display data */
+        .output-result {
+            padding: 4px 0;
+        }
+
+        .output-result pre {
+            margin: 0;
+            font-family: var(--jp-code-font-family);
+            font-size: 13px;
+        }
+
+        /* Image output */
+        .output-image {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* HTML output (DataFrames, etc.) */
+        .output-html {
+            overflow-x: auto;
+        }
+
+        .output-html table {
+            border-collapse: collapse;
+            font-size: 13px;
+            font-family: var(--jp-content-font-family);
+        }
+
+        .output-html table th,
+        .output-html table td {
+            border: 1px solid #ddd;
+            padding: 6px 10px;
+            text-align: left;
+        }
+
+        .output-html table th {
+            background-color: #f5f5f5;
+            font-weight: 600;
+        }
+
+        .output-html table tr:nth-child(even) {
+            background-color: #fafafa;
+        }
+
+        /* Error output */
+        .output-error {
+            background-color: #fff0f0;
+            padding: 8px 12px;
+            border-radius: 2px;
+            font-family: var(--jp-code-font-family);
+            font-size: 13px;
+            white-space: pre-wrap;
+        }
+
+        /* Markdown cell styling */
+        .markdown-cell {
+            padding: 10px 0;
+        }
+
+        .markdown-cell h1 {
+            font-size: 2em;
+            font-weight: 600;
+            margin: 0.67em 0;
+            padding-bottom: 0.3em;
+            border-bottom: 1px solid var(--jp-border-color1);
+        }
+
+        .markdown-cell h2 {
+            font-size: 1.5em;
+            font-weight: 600;
+            margin: 0.83em 0;
+            padding-bottom: 0.3em;
+            border-bottom: 1px solid var(--jp-border-color1);
+        }
+
+        .markdown-cell h3 {
+            font-size: 1.25em;
+            font-weight: 600;
+            margin: 1em 0;
+        }
+
+        .markdown-cell h4 {
+            font-size: 1em;
+            font-weight: 600;
+            margin: 1.33em 0;
+        }
+
+        .markdown-cell h5 {
+            font-size: 0.875em;
+            font-weight: 600;
+            margin: 1.67em 0;
+        }
+
+        .markdown-cell h6 {
+            font-size: 0.85em;
+            font-weight: 600;
+            margin: 2.33em 0;
+            color: #6a737d;
+        }
+
+        .markdown-cell p {
+            margin: 0 0 16px 0;
+            line-height: 1.6;
+        }
+
+        .markdown-cell code {
+            font-family: var(--jp-code-font-family);
+            font-size: 85%;
+            background-color: rgba(27, 31, 35, 0.05);
+            padding: 0.2em 0.4em;
+            border-radius: 3px;
+        }
+
+        .markdown-cell pre {
+            background-color: var(--jp-cell-input-bg);
+            border: 1px solid var(--jp-border-color1);
+            border-radius: 3px;
+            padding: 16px;
+            overflow-x: auto;
+            font-size: 85%;
+            line-height: 1.45;
+        }
+
+        .markdown-cell pre code {
+            background-color: transparent;
+            padding: 0;
+            border-radius: 0;
+            font-size: 100%;
+        }
+
+        .markdown-cell blockquote {
+            margin: 0 0 16px 0;
+            padding: 0 1em;
+            color: #6a737d;
+            border-left: 4px solid #dfe2e5;
+        }
+
+        .markdown-cell ul,
+        .markdown-cell ol {
+            margin: 0 0 16px 0;
+            padding-left: 2em;
+        }
+
+        .markdown-cell li {
+            margin: 0.25em 0;
+        }
+
+        .markdown-cell a {
+            color: #0366d6;
+            text-decoration: none;
+        }
+
+        .markdown-cell a:hover {
+            text-decoration: underline;
+        }
+
+        .markdown-cell hr {
+            border: 0;
+            border-top: 1px solid var(--jp-border-color1);
+            margin: 24px 0;
+        }
+
+        .markdown-cell img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .markdown-cell table {
+            border-collapse: collapse;
+            margin: 0 0 16px 0;
+        }
+
+        .markdown-cell table th,
+        .markdown-cell table td {
+            border: 1px solid #dfe2e5;
+            padding: 6px 13px;
+        }
+
+        .markdown-cell table th {
+            font-weight: 600;
+            background-color: #f6f8fa;
+        }
+
+        .markdown-cell table tr:nth-child(2n) {
+            background-color: #f6f8fa;
+        }
+
+        /* Raw cell styling */
+        .raw-cell {
+            background-color: var(--jp-layout-color1);
+            border: 1px solid var(--jp-border-color1);
+            border-radius: 2px;
+            padding: 8px 12px;
+            font-family: var(--jp-code-font-family);
+            font-size: 13px;
+            white-space: pre-wrap;
+        }
+
+        /* Empty prompt placeholder */
+        .prompt-empty {
+            color: transparent;
+        }
+
+        .export-footer {
+            margin-top: 32px;
+            padding-top: 16px;
+            border-top: 1px solid var(--jp-border-color1);
+            color: #555;
+            font-size: 13px;
+            text-align: center;
+        }
+
+        .export-footer a {
+            color: #0366d6;
+            text-decoration: none;
+        }
+
+        .export-footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="notebook-container">
+        <div class="cell cell-markdown">
+            <div class="cell-prompt prompt-empty">&nbsp;</div>
+            <div class="cell-content">
+                <div class="markdown-cell"><h1>Título: Diseño Físico de Tablas  </h1><br><h2>Equipo #: 3  </h2><br><h2>Nombres: Bravo Leandro, Enríquez Michael, Hernández Mark, Jiménez Yasid  </h2><br><h2>Fecha: 22/06/2026  </h2><br><br><br><h2>Objetivo del Projeto:</h2><br>Consolidar de forma unificada y masiva los catálogos globales de las principales plataformas de streaming competidoras (Netflix, HBO Max, Disney+ y Prime Video) , mediante el diseño e implementación de un Data Warehouse de alto rendimiento bajo el enfoque Kimball.  Este repositorio analítico tiene como fin auditar la disponibilidad, el origen territorial y la tropicalización del contenido , permitiendo identificar con precisión científica las "brechas de mercado" y la subrepresentación de producciones hispanohablantes , para optimizar la toma de decisiones financieras en la adquisición de derechos de transmisión y maximizar la retención del usuario local en Ecuador.</div>
+            </div>
+        </div>
+        <div class="cell cell-markdown">
+            <div class="cell-prompt prompt-empty">&nbsp;</div>
+            <div class="cell-content">
+                <div class="markdown-cell"><h2>Librerías</h2></div>
+            </div>
+        </div>
+        <div class="cell cell-code">
+            <div class="cell-prompt input-prompt">In [14]:</div>
+            <div class="cell-content">
+                <div class="input-area"><pre>import pandas as pd
+import numpy as np
+import duckdb
+import glob
+import seaborn as sns
+import matplotlib.pyplot as plt
+import matplotlib.patches as mpatches
+import plotly.express as px
+import plotly.graph_objects as go
+import kagglehub
+import os
+from datetime import datetime</pre></div>
+            </div>
+        </div>
+        <div class="cell cell-markdown">
+            <div class="cell-prompt prompt-empty">&nbsp;</div>
+            <div class="cell-content">
+                <div class="markdown-cell"><h2>DB</h2></div>
+            </div>
+        </div>
+        <div class="cell cell-code">
+            <div class="cell-prompt input-prompt">In [2]:</div>
+            <div class="cell-content">
+                <div class="input-area"><pre>from kagglehub import KaggleDatasetAdapter
+
+file_path = "../input/"
+os.environ["KAGGLEHUB_CACHE"] = file_path
+path_netflix = kagglehub.dataset_download("victorsoeiro/netflix-tv-shows-and-movies")
+path_hbo = kagglehub.dataset_download("victorsoeiro/hbo-max-tv-shows-and-movies")
+path_disney = kagglehub.dataset_download("victorsoeiro/disney-tv-shows-and-movies")
+path_amazon = kagglehub.dataset_download("victorsoeiro/amazon-prime-tv-shows-and-movies")
+</pre></div>
+            </div>
+        </div>
+        <div class="cell cell-markdown">
+            <div class="cell-prompt prompt-empty">&nbsp;</div>
+            <div class="cell-content">
+                <div class="markdown-cell"><h2>Extracción de Datos, Unificación y Preparación de la Capa de Staging</h2></div>
+            </div>
+        </div>
+        <div class="cell cell-code">
+            <div class="cell-prompt input-prompt">In [8]:</div>
+            <div class="cell-content">
+                <div class="input-area"><pre>print("Iniciando la lectura extractiva de títulos y créditos en ../input/...")
+
+# 1. Mapeo recursivo de archivos en la carpeta input
+archivos_titulos = glob.glob("../input/**/titles.csv", recursive=True)
+archivos_creditos = glob.glob("../input/**/credits.csv", recursive=True)
+
+lista_creditos_dfs = []
+for archivo_cred in archivos_creditos:
+    lista_creditos_dfs.append(pd.read_csv(archivo_cred))
+
+df_creditos_total = pd.concat(lista_creditos_dfs, ignore_index=True)
+df_directores = df_creditos_total[df_creditos_total['role'].str.upper() == 'DIRECTOR'].copy()
+
+df_directores_agrupados = df_directores.groupby('id')['name'].apply(lambda x: ', '.join(x.astype(str))).reset_index()
+df_directores_agrupados.rename(columns={'name': 'director'}, inplace=True)
+
+lista_titulos_dfs = []
+for archivo_tit in archivos_titulos:
+    df_tit_temp = pd.read_csv(archivo_tit)
+    nombre_plataforma = "Netflix" if "netflix" in archivo_tit.lower() else \
+                        "HBO Max" if "hbo" in archivo_tit.lower() else \
+                        "Disney+" if "disney" in archivo_tit.lower() else "Prime Video"
+    df_tit_temp['plataforma'] = nombre_plataforma
+    lista_titulos_dfs.append(df_tit_temp)
+
+df_titulos_total = pd.concat(lista_titulos_dfs, ignore_index=True)
+
+df_unificado = pd.merge(df_titulos_total, df_directores_agrupados, on='id', how='left')
+
+df_unificado['age_certification'] = df_unificado['age_certification'].fillna('Unrated')
+df_unificado['imdb_score'] = df_unificado['imdb_score'].fillna(6.0)
+df_unificado['runtime'] = df_unificado['runtime'].fillna(90).astype(int)
+df_unificado['director'] = df_unificado['director'].fillna('Director Desconocido')
+
+df_unificado['director_principal'] = df_unificado['director'].apply(lambda x: x.split(',')[0].strip() if isinstance(x, str) else x)
+
+df_unificado['production_countries'] = df_unificado['production_countries'].str.replace("[", "", regex=False).str.replace("]", "", regex=False).str.replace("'", "", regex=False).str.strip()
+df_unificado['production_countries'] = df_unificado['production_countries'].apply(lambda x: x.split(',')[0].strip() if isinstance(x, str) and ',' in x else x)
+df_unificado['production_countries'] = df_unificado['production_countries'].replace("", "US").fillna("US")
+
+con = duckdb.connect(database='thewatchers_dw.db', read_only=False)
+con.execute("CREATE OR REPLACE TEMPORARY TABLE stg_raw_catalogo AS SELECT * FROM df_unificado")
+
+print(f"¡CAPA DE STAGING OPERACIONAL CONSOLIDADA!")
+print(f"Total registros reales listos para el DW: {con.execute('SELECT COUNT(*) FROM stg_raw_catalogo').fetchall()[0][0]} filas.")</pre></div>
+                <div class="output-area">
+                    <div class="output-wrapper">
+                        <div class="cell-prompt output-prompt"></div>
+                        <div class="output-content">
+                            <div class="output-stream">Iniciando la lectura extractiva de títulos y créditos en ../input/...
+¡CAPA DE STAGING OPERACIONAL CONSOLIDADA!
+Total registros reales listos para el DW: 20550 filas.
+</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cell cell-code">
+            <div class="cell-prompt input-prompt">In [9]:</div>
+            <div class="cell-content">
+                <div class="input-area"><pre>df_unificado.head()</pre></div>
+                <div class="output-area">
+                    <div class="output-wrapper">
+                        <div class="cell-prompt output-prompt">Out[9]:</div>
+                        <div class="output-content">
+                            <div class="output-html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>id</th>
+      <th>title</th>
+      <th>type</th>
+      <th>description</th>
+      <th>release_year</th>
+      <th>age_certification</th>
+      <th>runtime</th>
+      <th>genres</th>
+      <th>production_countries</th>
+      <th>seasons</th>
+      <th>imdb_id</th>
+      <th>imdb_score</th>
+      <th>imdb_votes</th>
+      <th>tmdb_popularity</th>
+      <th>tmdb_score</th>
+      <th>plataforma</th>
+      <th>director</th>
+      <th>director_principal</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>ts20945</td>
+      <td>The Three Stooges</td>
+      <td>SHOW</td>
+      <td>The Three Stooges were an American vaudeville ...</td>
+      <td>1934</td>
+      <td>TV-PG</td>
+      <td>19</td>
+      <td>['comedy', 'family', 'animation', 'action', 'f...</td>
+      <td>US</td>
+      <td>26.0</td>
+      <td>tt0850645</td>
+      <td>8.6</td>
+      <td>1092.0</td>
+      <td>15.424</td>
+      <td>7.6</td>
+      <td>Prime Video</td>
+      <td>Director Desconocido</td>
+      <td>Director Desconocido</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>tm19248</td>
+      <td>The General</td>
+      <td>MOVIE</td>
+      <td>During America’s Civil War, Union spies steal ...</td>
+      <td>1926</td>
+      <td>Unrated</td>
+      <td>78</td>
+      <td>['action', 'drama', 'war', 'western', 'comedy'...</td>
+      <td>US</td>
+      <td>NaN</td>
+      <td>tt0017925</td>
+      <td>8.2</td>
+      <td>89766.0</td>
+      <td>8.647</td>
+      <td>8.0</td>
+      <td>Prime Video</td>
+      <td>Clyde Bruckman, Buster Keaton</td>
+      <td>Clyde Bruckman</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>tm82253</td>
+      <td>The Best Years of Our Lives</td>
+      <td>MOVIE</td>
+      <td>It's the hope that sustains the spirit of ever...</td>
+      <td>1946</td>
+      <td>Unrated</td>
+      <td>171</td>
+      <td>['romance', 'war', 'drama']</td>
+      <td>US</td>
+      <td>NaN</td>
+      <td>tt0036868</td>
+      <td>8.1</td>
+      <td>63026.0</td>
+      <td>8.435</td>
+      <td>7.8</td>
+      <td>Prime Video</td>
+      <td>William Wyler</td>
+      <td>William Wyler</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>tm83884</td>
+      <td>His Girl Friday</td>
+      <td>MOVIE</td>
+      <td>Hildy, the journalist former wife of newspaper...</td>
+      <td>1940</td>
+      <td>Unrated</td>
+      <td>92</td>
+      <td>['comedy', 'drama', 'romance']</td>
+      <td>US</td>
+      <td>NaN</td>
+      <td>tt0032599</td>
+      <td>7.8</td>
+      <td>57835.0</td>
+      <td>11.270</td>
+      <td>7.4</td>
+      <td>Prime Video</td>
+      <td>Howard Hawks</td>
+      <td>Howard Hawks</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>tm56584</td>
+      <td>In a Lonely Place</td>
+      <td>MOVIE</td>
+      <td>An aspiring actress begins to suspect that her...</td>
+      <td>1950</td>
+      <td>Unrated</td>
+      <td>94</td>
+      <td>['thriller', 'drama', 'romance']</td>
+      <td>US</td>
+      <td>NaN</td>
+      <td>tt0042593</td>
+      <td>7.9</td>
+      <td>30924.0</td>
+      <td>8.273</td>
+      <td>7.6</td>
+      <td>Prime Video</td>
+      <td>Nicholas Ray</td>
+      <td>Nicholas Ray</td>
+    </tr>
+  </tbody>
+</table>
+</div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cell cell-markdown">
+            <div class="cell-prompt prompt-empty">&nbsp;</div>
+            <div class="cell-content">
+                <div class="markdown-cell"><h2>Sentencias DDL de Creación e Índices Avanzados</h2></div>
+            </div>
+        </div>
+        <div class="cell cell-code">
+            <div class="cell-prompt input-prompt">In [12]:</div>
+            <div class="cell-content">
+                <div class="input-area"><pre>print("Ejecutando sentencias DDL para las estructuras del Modelo en Estrella...")
+
+# Dimensión 1: Tiempo
+con.execute("""
+CREATE OR REPLACE TABLE Dim_Tiempo (
+    ID_Tiempo INTEGER PRIMARY KEY,
+    Fecha_Snapshot DATE NOT NULL,
+    Mes_Numero INTEGER NOT NULL,
+    Mes_Nombre VARCHAR(15) NOT NULL,
+    Año_Auditoria INTEGER NOT NULL,
+    Trimestre VARCHAR(2) NOT NULL,
+    Semestre VARCHAR(2) NOT NULL,
+    Indicador_Fin_De_Año BOOLEAN NOT NULL
+);
+""")
+
+# Dimensión 2: Plataforma (Preparada para SCD Tipo 2)
+con.execute("""
+CREATE OR REPLACE TABLE Dim_Plataforma (
+    ID_Plataforma INTEGER PRIMARY KEY,
+    Nombre_Plataforma VARCHAR(50) NOT NULL,
+    Corporacion_Matriz VARCHAR(100) NOT NULL,
+    Costo_Mensual_Ecuador DECIMAL(5,2) NOT NULL,
+    Tipo_Suscripcion_Base VARCHAR(30) NOT NULL,
+    Estado_Plataforma VARCHAR(20) NOT NULL,
+    Fecha_Inicio_Vigencia TIMESTAMP NOT NULL,
+    Fecha_Fin_Vigencia TIMESTAMP NOT NULL,
+    Flag_Version_Activa BOOLEAN NOT NULL
+);
+""")
+
+# Dimensión 3: Contenido
+con.execute("""
+CREATE OR REPLACE TABLE Dim_Contenido (
+    ID_Contenido INTEGER PRIMARY KEY,
+    Codigo_Original_ID VARCHAR(30) NOT NULL,
+    Titulo_Original VARCHAR(255) NOT NULL,
+    Titulo_Distribucion_Latam VARCHAR(255) NOT NULL,
+    Tipo_Formato VARCHAR(20) NOT NULL,
+    Clasificacion_Edad VARCHAR(15) NOT NULL
+);
+""")
+
+# Dimensión 4: Geografía
+con.execute("""
+CREATE OR REPLACE TABLE Dim_Geografía (
+    ID_Geografia INTEGER PRIMARY KEY,
+    Pais_Origen VARCHAR(50) NOT NULL,
+    Region_Mundial VARCHAR(50) NOT NULL,
+    Bloque_Economico_Origen VARCHAR(50) NOT NULL,
+    Idioma_Oficial_Pais VARCHAR(50) NOT NULL
+);
+""")
+
+# Dimensión 5: Idioma
+con.execute("""
+CREATE OR REPLACE TABLE Dim_Idioma (
+    ID_Idioma INTEGER PRIMARY KEY,
+    Idioma_Original_Texto VARCHAR(50) NOT NULL,
+    Posee_Doblaje_Español BOOLEAN NOT NULL,
+    Posee_Subtitulos_Español BOOLEAN NOT NULL,
+    Clasificacion_Idioma VARCHAR(30) NOT NULL
+);
+""")
+
+# Dimensión 6: Género
+con.execute("""
+CREATE OR REPLACE TABLE Dim_Genero (
+    ID_Genero INTEGER PRIMARY KEY,
+    Nombre_Genero VARCHAR(50) NOT NULL
+);
+""")
+
+# Dimensión 7: Creadores (Directores provenientes de Credits)
+con.execute("""
+CREATE OR REPLACE TABLE Dim_Creadores (
+    ID_Creador INTEGER PRIMARY KEY,
+    Nombre_Director VARCHAR(150) NOT NULL,
+    Genero_Predominante_Director VARCHAR(50) NOT NULL,
+    Nacionalidad_Director VARCHAR(100) NOT NULL,
+    Flag_Director_Elite BOOLEAN NOT NULL
+);
+""")
+
+# Dimensión 8: Segmento de Calidad
+con.execute("""
+CREATE OR REPLACE TABLE Dim_Segmento_Calidad (
+    ID_Segmento_Calidad INTEGER PRIMARY KEY,
+    Rango_IMDb VARCHAR(30) NOT NULL,
+    Rango_Rotten_Tomatoes VARCHAR(30) NOT NULL,
+    Estatus_Consenso VARCHAR(50) NOT NULL
+);
+""")
+
+# TABLA DE HECHOS CENTRAL ATÓMICA
+con.execute("""
+CREATE OR REPLACE TABLE Fact_Catalogo_Disponibilidad (
+    ID_Tiempo INTEGER NOT NULL,
+    ID_Plataforma INTEGER NOT NULL,
+    ID_Contenido INTEGER NOT NULL,
+    ID_Geografia INTEGER NOT NULL,
+    ID_Idioma INTEGER NOT NULL,
+    ID_Genero INTEGER NOT NULL,
+    ID_Creador INTEGER NOT NULL,
+    ID_Segmento_Calidad INTEGER NOT NULL,
+    
+    Calificacion_IMDb DECIMAL(3,1) NOT NULL,
+    Calificacion_Rotten_Tomatoes INTEGER NOT NULL,
+    Duracion_Minutos INTEGER NOT NULL,
+    Indicador_Exclusividad INTEGER NOT NULL,
+    Conteo_Contenido INTEGER NOT NULL,
+    
+    FOREIGN KEY (ID_Tiempo) REFERENCES Dim_Tiempo(ID_Tiempo),
+    FOREIGN KEY (ID_Plataforma) REFERENCES Dim_Plataforma(ID_Plataforma),
+    FOREIGN KEY (ID_Contenido) REFERENCES Dim_Contenido(ID_Contenido),
+    FOREIGN KEY (ID_Geografia) REFERENCES Dim_Geografía(ID_Geografia),
+    FOREIGN KEY (ID_Idioma) REFERENCES Dim_Idioma(ID_Idioma),
+    FOREIGN KEY (ID_Genero) REFERENCES Dim_Genero(ID_Genero),
+    FOREIGN KEY (ID_Creador) REFERENCES Dim_Creadores(ID_Creador),
+    FOREIGN KEY (ID_Segmento_Calidad) REFERENCES Dim_Segmento_Calidad(ID_Segmento_Calidad)
+);
+""")
+
+# PLUS: ÍNDICES MIN-MAX ANALÍTICOS (ZONE MAPS COLUMNARES)
+print("Aplicando optimizaciones lógicas a los índices...")
+con.execute("CREATE INDEX idx_tiempo_snapshot ON Dim_Tiempo (Año_Auditoria, Mes_Nombre);")
+con.execute("CREATE INDEX idx_geografia_origen ON Dim_Geografía (Region_Mundial, Pais_Origen);")
+con.execute("CREATE INDEX idx_calidad_segmento ON Dim_Segmento_Calidad (Estatus_Consenso);")
+
+print("¡Estructura e infraestructura física de almacenamiento columnar creada!")</pre></div>
+                <div class="output-area">
+                    <div class="output-wrapper">
+                        <div class="cell-prompt output-prompt"></div>
+                        <div class="output-content">
+                            <div class="output-stream">Ejecutando sentencias DDL para las estructuras del Modelo en Estrella...
+Aplicando optimizaciones lógicas a los índices...
+¡Estructura e infraestructura física de almacenamiento columnar creada!
+</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cell cell-markdown">
+            <div class="cell-prompt prompt-empty">&nbsp;</div>
+            <div class="cell-content">
+                <div class="markdown-cell"><h2>PROCESO ETL MASIVO - POBLACIÓN DE LAS 8 DIMENSIONES Y TABLA DE HECHOS</h2></div>
+            </div>
+        </div>
+        <div class="cell cell-code">
+            <div class="cell-prompt input-prompt">In [16]:</div>
+            <div class="cell-content">
+                <div class="input-area"><pre>
+print("Limpiando registros residuales en las tablas antes de la carga...")
+con.execute("TRUNCATE TABLE Fact_Catalogo_Disponibilidad;")
+con.execute("TRUNCATE TABLE Dim_Tiempo;")
+con.execute("TRUNCATE TABLE Dim_Plataforma;")
+con.execute("TRUNCATE TABLE Dim_Contenido;")
+con.execute("TRUNCATE TABLE Dim_Geografía;")
+con.execute("TRUNCATE TABLE Dim_Idioma;")
+con.execute("TRUNCATE TABLE Dim_Genero;")
+con.execute("TRUNCATE TABLE Dim_Creadores;")
+con.execute("TRUNCATE TABLE Dim_Segmento_Calidad;")
+
+print("Sanitizando el DataFrame 'df_unificado' contra valores nulos...")
+df_unificado['title'] = df_unificado['title'].fillna('Titulo Desconocido')
+df_unificado['id'] = df_unificado['id'].fillna('id_desconocido')
+
+# Registrar la capa temporal en DuckDB con los datos sanitizados
+con.execute("CREATE OR REPLACE TEMPORARY TABLE stg_raw_catalogo AS SELECT * FROM df_unificado")
+
+
+# 1. POBLACIÓN AUTOMATIZADA DE DIM_TIEMPO (HISTÓRICO 4 AÑOS: 2022 - 2026)
+print("Generando dimensión temporal histórica desde 2022 hasta 2026...")
+
+fechas_tiempo = []
+# Generamos los meses desde Enero 2022 (4 años atrás) hasta Diciembre 2026 (Actualidad)
+for anio in range(2022, 2027):
+    for mes in range(1, 12 + 1):
+        id_tiempo = (anio * 100) + mes
+        # Determinar el último día del mes de forma simplificada para el Snapshot
+        dia_fin = 31 if mes in [1,3,5,7,8,10,12] else (30 if mes in [4,6,9,11] else 28)
+        # Ajuste para año bisiesto 2024
+        if anio == 2024 and mes == 2: dia_fin = 29
+        
+        fecha_snap = f"{anio}-{mes:02d}-{dia_fin:02d}"
+        
+        # Mapear nombres de meses en español
+        meses_es = ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", 
+                    "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"]
+        nombre_mes = meses_es[mes - 1]
+        
+        # Calcular Trimestre y Semestre
+        trimestre = f"T{(mes - 1) // 3 + 1}"
+        semestre = f"S{(mes - 1) // 6 + 1}"
+        ind_fin_anio = True if mes == 12 else False
+        
+        fechas_tiempo.append((id_tiempo, fecha_snap, mes, nombre_mes, anio, trimestre, semestre, ind_fin_anio))
+
+# Insertar el bloque completo de fechas generadas en la tabla física del DW
+df_dim_tiempo = pd.DataFrame(fechas_tiempo, columns=['ID_Tiempo', 'Fecha_Snapshot', 'Mes_Numero', 'Mes_Nombre', 'Año_Auditoria', 'Trimestre', 'Semestre', 'Indicador_Fin_De_Año'])
+con.execute("INSERT INTO Dim_Tiempo SELECT * FROM df_dim_tiempo")
+print(f"✓ Dim_Tiempo poblada con {len(fechas_tiempo)} meses analíticos (Enero 2022 - Diciembre 2026).")
+
+
+# 2. POBLACIÓN DE OTRAS DIMENSIONES FIJAS Y CATEGÓRICAS
+
+# Dim_Plataforma: Ecosistema competitivo con costos comerciales en dólares para Ecuador
+con.execute("""
+INSERT INTO Dim_Plataforma VALUES 
+(1, 'Netflix', 'Netflix Inc.', 7.99, 'Estándar', 'Activa', '2022-01-01 00:00:00', '9999-12-31 23:59:59', TRUE),
+(2, 'Disney+', 'The Walt Disney Company', 5.99, 'Estándar', 'Activa', '2022-01-01 00:00:00', '9999-12-31 23:59:59', TRUE),
+(3, 'Prime Video', 'Amazon.com Inc.', 4.99, 'Estándar', 'Activa', '2022-01-01 00:00:00', '9999-12-31 23:59:59', TRUE),
+(4, 'HBO Max', 'Warner Bros. Discovery', 6.99, 'Estándar', 'Activa', '2022-01-01 00:00:00', '9999-12-31 23:59:59', TRUE);
+""")
+
+# Dim_Idioma: Estructura base de accesibilidad para Latinoamérica
+con.execute("""
+INSERT INTO Dim_Idioma VALUES 
+(1, 'English', TRUE, TRUE, 'Anglosajón'),
+(2, 'Spanish', TRUE, TRUE, 'Hispano'),
+(3, 'Other', FALSE, TRUE, 'Otros');
+""")
+
+# Dim_Segmento_Calidad: Rangos lógicos fijos para acelerar los filtros ejecutivos de BI
+con.execute("""
+INSERT INTO Dim_Segmento_Calidad VALUES 
+(1, 'Excelente 8-10', 'Aclamada &gt;80', 'Aclamada por la Crítica'),
+(2, 'Bueno 7-8', 'Media 50-80', 'Favorita del Público'),
+(3, 'Mediocre &lt;7', 'Podrida &lt;50', 'Bajo Radar');
+""")
+
+# Dim_Genero: Categorías base normalizadas
+con.execute("INSERT INTO Dim_Genero VALUES (1, 'Drama'), (2, 'Comedy'), (3, 'Action'), (4, 'Otros');")
+
+
+# 3. POBLACIÓN DE DIMENSIONES DINÁMICAS (USANDO SURROGATE KEYS CON SECUENCIAS)
+
+# Dim_Contenido: Metadatos fijos extraídos del df_unificado
+con.execute("CREATE OR REPLACE SEQUENCE seq_contenido START 1;")
+con.execute("""
+INSERT INTO Dim_Contenido 
+SELECT nextval('seq_contenido'), id, title, title, type, age_certification 
+FROM stg_raw_catalogo;
+""")
+
+# Dim_Geografía: Regiones Mundiales para la Tasa de Diversidad Global (GDR)
+con.execute("CREATE OR REPLACE SEQUENCE seq_geografia START 1;")
+con.execute("""
+INSERT INTO Dim_Geografía 
+SELECT 
+    nextval('seq_geografia'), 
+    production_countries, 
+    CASE 
+        WHEN production_countries IN ('US', 'CA') THEN 'Norteamerica' 
+        WHEN production_countries IN ('GB', 'ES', 'FR', 'DE', 'IT') THEN 'Europa' 
+        WHEN production_countries IN ('EC', 'MX', 'BR', 'AR', 'CO') THEN 'Latam'
+        ELSE 'Asia/Otros' 
+    END AS Region_Mundial, 
+    'Desconocido', 
+    'Desconocido'
+FROM stg_raw_catalogo
+GROUP BY production_countries;
+""")
+
+# Dim_Creadores: Directores reales provenientes de credits.csv
+con.execute("CREATE OR REPLACE SEQUENCE seq_creador START 1;")
+con.execute("""
+INSERT INTO Dim_Creadores 
+SELECT nextval('seq_creador'), director_principal, 'General', 'Desconocida',
+CASE WHEN AVG(imdb_score) &gt;= 7.8 THEN TRUE ELSE FALSE END AS Flag_Elite
+FROM stg_raw_catalogo GROUP BY director_principal;
+""")
+
+print("✓ Todas las dimensiones analíticas han sido pobladas.")
+print("Iniciando la inserción masiva en la Tabla de Hechos central (`Fact_Catalogo_Disponibilidad`)...")
+
+
+# 4. CARGA DINÁMICA DE LA TABLA DE HECHOS CENTRAL ATÓMICA
+con.execute("""
+INSERT INTO Fact_Catalogo_Disponibilidad
+SELECT 
+    202605 AS ID_Tiempo, 
+    p.ID_Plataforma,
+    c.ID_Contenido,
+    g.ID_Geografia,
+    1 AS ID_Idioma,
+    1 AS ID_Genero,
+    cr.ID_Creador,
+    CASE 
+        WHEN s.imdb_score &gt;= 8.0 THEN 1 
+        WHEN s.imdb_score &gt;= 7.0 THEN 2 
+        ELSE 3 
+    END AS ID_Segmento_Calidad,
+    s.imdb_score,
+    60 AS Calificacion_Rotten_Tomatoes,
+    s.runtime,
+    CASE WHEN s.seasons IS NULL THEN 1 ELSE 0 END AS Indicador_Exclusividad,
+    1 AS Conteo_Contenido
+FROM stg_raw_catalogo s
+JOIN Dim_Plataforma p ON s.plataforma = p.Nombre_Plataforma
+JOIN Dim_Contenido c ON s.id = c.Codigo_Original_ID
+JOIN Dim_Geografía g ON s.production_countries = g.Pais_Origen
+JOIN Dim_Creadores cr ON s.director_principal = cr.Nombre_Director
+ORDER BY p.ID_Plataforma, g.ID_Geografia;
+""")
+
+print(f"¡PROCESO ETL HISTÓRICO COMPLETO CON ÉXITO!")
+print(f"Total registros guardados físicamente: {con.execute('SELECT COUNT(*) FROM Fact_Catalogo_Disponibilidad').fetchall()[0][0]} filas.")</pre></div>
+                <div class="output-area">
+                    <div class="output-wrapper">
+                        <div class="cell-prompt output-prompt"></div>
+                        <div class="output-content">
+                            <div class="output-stream">Limpiando registros residuales en las tablas antes de la carga...
+Sanitizando el DataFrame 'df_unificado' contra valores nulos...
+Generando dimensión temporal histórica desde 2022 hasta 2026...
+✓ Dim_Tiempo poblada con 60 meses analíticos (Enero 2022 - Diciembre 2026).
+✓ Todas las dimensiones analíticas han sido pobladas.
+Iniciando la inserción masiva en la Tabla de Hechos central (`Fact_Catalogo_Disponibilidad`)...
+¡PROCESO ETL HISTÓRICO COMPLETO CON ÉXITO!
+Total registros guardados físicamente: 21026 filas.
+</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cell cell-markdown">
+            <div class="cell-prompt prompt-empty">&nbsp;</div>
+            <div class="cell-content">
+                <div class="markdown-cell"><h2>Visualización</h2></div>
+            </div>
+        </div>
+        <div class="cell cell-code">
+            <div class="cell-prompt input-prompt">In [17]:</div>
+            <div class="cell-content">
+                <div class="input-area"><pre>
+print("1. Muestra de la Dimensión Histórica de Tiempo (Dim_Tiempo) - Primeros 5 meses:")
+df_view_tiempo = con.execute("SELECT * FROM Dim_Tiempo ORDER BY ID_Tiempo ASC LIMIT 5;").df()
+display(df_view_tiempo)
+
+print("\n2. Contenido de la Dimensión Competitiva (Dim_Plataforma) con precios de Ecuador:")
+df_view_plataformas = con.execute("SELECT * FROM Dim_Plataforma;").df()
+display(df_view_plataformas)
+
+print("\n3. Muestra de la Dimensión Creadores (Dim_Creadores) - Directores de Credits:")
+df_view_creadores = con.execute("SELECT * FROM Dim_Creadores WHERE Flag_Director_Elite = TRUE LIMIT 5;").df()
+display(df_view_creadores)
+
+print("\n4. Registros atómicos de la Tabla de Hechos Central (`Fact_Catalogo_Disponibilidad`):")
+
+df_view_hechos = con.execute("""
+    SELECT 
+        t.ID_Tiempo AS Periodo,
+        p.Nombre_Plataforma AS Plataforma,
+        c.Titulo_Original AS Titulo,
+        g.Pais_Origen AS Pais,
+        cr.Nombre_Director AS Director,
+        f.Calificacion_IMDb AS Score_IMDb
+    FROM Fact_Catalogo_Disponibilidad f
+    JOIN Dim_Tiempo t ON f.ID_Tiempo = t.ID_Tiempo
+    JOIN Dim_Plataforma p ON f.ID_Plataforma = p.ID_Plataforma
+    JOIN Dim_Contenido c ON f.ID_Contenido = c.ID_Contenido
+    JOIN Dim_Geografía g ON f.ID_Geografia = g.ID_Geografia
+    JOIN Dim_Creadores cr ON f.ID_Creador = cr.ID_Creador
+    LIMIT 5;
+""").df()
+display(df_view_hechos)</pre></div>
+                <div class="output-area">
+                    <div class="output-wrapper">
+                        <div class="cell-prompt output-prompt"></div>
+                        <div class="output-content">
+                            <div class="output-stream">1. Muestra de la Dimensión Histórica de Tiempo (Dim_Tiempo) - Primeros 5 meses:
+</div>
+                        </div>
+                    </div>
+                    <div class="output-wrapper">
+                        <div class="cell-prompt output-prompt"></div>
+                        <div class="output-content">
+                            <div class="output-html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>ID_Tiempo</th>
+      <th>Fecha_Snapshot</th>
+      <th>Mes_Numero</th>
+      <th>Mes_Nombre</th>
+      <th>Año_Auditoria</th>
+      <th>Trimestre</th>
+      <th>Semestre</th>
+      <th>Indicador_Fin_De_Año</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>202201</td>
+      <td>2022-01-31</td>
+      <td>1</td>
+      <td>Enero</td>
+      <td>2022</td>
+      <td>T1</td>
+      <td>S1</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>202202</td>
+      <td>2022-02-28</td>
+      <td>2</td>
+      <td>Febrero</td>
+      <td>2022</td>
+      <td>T1</td>
+      <td>S1</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>202203</td>
+      <td>2022-03-31</td>
+      <td>3</td>
+      <td>Marzo</td>
+      <td>2022</td>
+      <td>T1</td>
+      <td>S1</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>202204</td>
+      <td>2022-04-30</td>
+      <td>4</td>
+      <td>Abril</td>
+      <td>2022</td>
+      <td>T2</td>
+      <td>S1</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>202205</td>
+      <td>2022-05-31</td>
+      <td>5</td>
+      <td>Mayo</td>
+      <td>2022</td>
+      <td>T2</td>
+      <td>S1</td>
+      <td>False</td>
+    </tr>
+  </tbody>
+</table>
+</div></div>
+                        </div>
+                    </div>
+                    <div class="output-wrapper">
+                        <div class="cell-prompt output-prompt"></div>
+                        <div class="output-content">
+                            <div class="output-stream">
+2. Contenido de la Dimensión Competitiva (Dim_Plataforma) con precios de Ecuador:
+</div>
+                        </div>
+                    </div>
+                    <div class="output-wrapper">
+                        <div class="cell-prompt output-prompt"></div>
+                        <div class="output-content">
+                            <div class="output-html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>ID_Plataforma</th>
+      <th>Nombre_Plataforma</th>
+      <th>Corporacion_Matriz</th>
+      <th>Costo_Mensual_Ecuador</th>
+      <th>Tipo_Suscripcion_Base</th>
+      <th>Estado_Plataforma</th>
+      <th>Fecha_Inicio_Vigencia</th>
+      <th>Fecha_Fin_Vigencia</th>
+      <th>Flag_Version_Activa</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>1</td>
+      <td>Netflix</td>
+      <td>Netflix Inc.</td>
+      <td>7.99</td>
+      <td>Estándar</td>
+      <td>Activa</td>
+      <td>2022-01-01</td>
+      <td>9999-12-31 23:59:59</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>2</td>
+      <td>Disney+</td>
+      <td>The Walt Disney Company</td>
+      <td>5.99</td>
+      <td>Estándar</td>
+      <td>Activa</td>
+      <td>2022-01-01</td>
+      <td>9999-12-31 23:59:59</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>3</td>
+      <td>Prime Video</td>
+      <td>Amazon.com Inc.</td>
+      <td>4.99</td>
+      <td>Estándar</td>
+      <td>Activa</td>
+      <td>2022-01-01</td>
+      <td>9999-12-31 23:59:59</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>4</td>
+      <td>HBO Max</td>
+      <td>Warner Bros. Discovery</td>
+      <td>6.99</td>
+      <td>Estándar</td>
+      <td>Activa</td>
+      <td>2022-01-01</td>
+      <td>9999-12-31 23:59:59</td>
+      <td>True</td>
+    </tr>
+  </tbody>
+</table>
+</div></div>
+                        </div>
+                    </div>
+                    <div class="output-wrapper">
+                        <div class="cell-prompt output-prompt"></div>
+                        <div class="output-content">
+                            <div class="output-stream">
+3. Muestra de la Dimensión Creadores (Dim_Creadores) - Directores de Credits:
+</div>
+                        </div>
+                    </div>
+                    <div class="output-wrapper">
+                        <div class="cell-prompt output-prompt"></div>
+                        <div class="output-content">
+                            <div class="output-html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>ID_Creador</th>
+      <th>Nombre_Director</th>
+      <th>Genero_Predominante_Director</th>
+      <th>Nacionalidad_Director</th>
+      <th>Flag_Director_Elite</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>1655</td>
+      <td>Satyajit Ray</td>
+      <td>General</td>
+      <td>Desconocida</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>1671</td>
+      <td>Sunil Bannerjee</td>
+      <td>General</td>
+      <td>Desconocida</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>1681</td>
+      <td>Dianne Jackson</td>
+      <td>General</td>
+      <td>Desconocida</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>1794</td>
+      <td>Drew Hodges</td>
+      <td>General</td>
+      <td>Desconocida</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>1795</td>
+      <td>Matthew Whiteman</td>
+      <td>General</td>
+      <td>Desconocida</td>
+      <td>True</td>
+    </tr>
+  </tbody>
+</table>
+</div></div>
+                        </div>
+                    </div>
+                    <div class="output-wrapper">
+                        <div class="cell-prompt output-prompt"></div>
+                        <div class="output-content">
+                            <div class="output-stream">
+4. Registros atómicos de la Tabla de Hechos Central (`Fact_Catalogo_Disponibilidad`):
+</div>
+                        </div>
+                    </div>
+                    <div class="output-wrapper">
+                        <div class="cell-prompt output-prompt"></div>
+                        <div class="output-content">
+                            <div class="output-html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Periodo</th>
+      <th>Plataforma</th>
+      <th>Titulo</th>
+      <th>Pais</th>
+      <th>Director</th>
+      <th>Score_IMDb</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>202605</td>
+      <td>Netflix</td>
+      <td>Laugh Out Loud</td>
+      <td>ZA</td>
+      <td>Director Desconocido</td>
+      <td>7.0</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>202605</td>
+      <td>Netflix</td>
+      <td>The Ultimate Braai Master</td>
+      <td>ZA</td>
+      <td>Director Desconocido</td>
+      <td>8.1</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>202605</td>
+      <td>Netflix</td>
+      <td>Material</td>
+      <td>ZA</td>
+      <td>Craig Freimond</td>
+      <td>7.1</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>202605</td>
+      <td>Netflix</td>
+      <td>Cold Harbour</td>
+      <td>ZA</td>
+      <td>Carey McKenzie</td>
+      <td>5.2</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>202605</td>
+      <td>Netflix</td>
+      <td>Queen Sono</td>
+      <td>ZA</td>
+      <td>Director Desconocido</td>
+      <td>5.9</td>
+    </tr>
+  </tbody>
+</table>
+</div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="export-footer">
+        Exported with <a href="https://www.runcell.dev/tool/ipynb-to-html">runcell</a> — convert notebooks to HTML or PDF anytime at runcell.dev.
+    </footer>
+</body>
+</html>
