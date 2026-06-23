@@ -365,7 +365,7 @@
         <div class="cell cell-markdown">
             <div class="cell-prompt prompt-empty">&nbsp;</div>
             <div class="cell-content">
-                <div class="markdown-cell"><h1>Título: Diseño Físico de Tablas  </h1><br><h2>Equipo #: 3  </h2><br><h2>Nombres: Bravo Leandro, Enríquez Michael, Hernández Mark, Jiménez Yasid  </h2><br><h2>Fecha: 22/06/2026  </h2><br><br><br><h2>Objetivo del Projeto:</h2><br>Consolidar de forma unificada y masiva los catálogos globales de las principales plataformas de streaming competidoras (Netflix, HBO Max, Disney+ y Prime Video) , mediante el diseño e implementación de un Data Warehouse de alto rendimiento bajo el enfoque Kimball.  Este repositorio analítico tiene como fin auditar la disponibilidad, el origen territorial y la tropicalización del contenido , permitiendo identificar con precisión científica las "brechas de mercado" y la subrepresentación de producciones hispanohablantes , para optimizar la toma de decisiones financieras en la adquisición de derechos de transmisión y maximizar la retención del usuario local en Ecuador.</div>
+                <div class="markdown-cell"><h1>Título: Diseño Físico de Tablas  </h1><br><h2>Equipo #: 3  </h2><br><h2>Nombres: Bravo Leandro, Enríquez Michael, Hernández Mark, Jiménez Yasid  </h2><br><h2>Fecha: 22/06/2026  </h2><br><br><br><h2>Objetivo del Proyecto:</h2><br>Consolidar de forma unificada y masiva los catálogos globales de las principales plataformas de streaming competidoras (Netflix, HBO Max, Disney+ y Prime Video) , mediante el diseño e implementación de un Data Warehouse de alto rendimiento bajo el enfoque Kimball.  Este repositorio analítico tiene como fin auditar la disponibilidad, el origen territorial y la tropicalización del contenido , permitiendo identificar con precisión científica las "brechas de mercado" y la subrepresentación de producciones hispanohablantes , para optimizar la toma de decisiones financieras en la adquisición de derechos de transmisión y maximizar la retención del usuario local en Ecuador.</div>
             </div>
         </div>
         <div class="cell cell-markdown">
@@ -375,7 +375,7 @@
             </div>
         </div>
         <div class="cell cell-code">
-            <div class="cell-prompt input-prompt">In [14]:</div>
+            <div class="cell-prompt input-prompt">In [ ]:</div>
             <div class="cell-content">
                 <div class="input-area"><pre>import pandas as pd
 import numpy as np
@@ -398,7 +398,7 @@ from datetime import datetime</pre></div>
             </div>
         </div>
         <div class="cell cell-code">
-            <div class="cell-prompt input-prompt">In [2]:</div>
+            <div class="cell-prompt input-prompt">In [ ]:</div>
             <div class="cell-content">
                 <div class="input-area"><pre>from kagglehub import KaggleDatasetAdapter
 
@@ -418,7 +418,7 @@ path_amazon = kagglehub.dataset_download("victorsoeiro/amazon-prime-tv-shows-and
             </div>
         </div>
         <div class="cell cell-code">
-            <div class="cell-prompt input-prompt">In [8]:</div>
+            <div class="cell-prompt input-prompt">In [ ]:</div>
             <div class="cell-content">
                 <div class="input-area"><pre>print("Iniciando la lectura extractiva de títulos y créditos en ../input/...")
 
@@ -479,12 +479,12 @@ Total registros reales listos para el DW: 20550 filas.
             </div>
         </div>
         <div class="cell cell-code">
-            <div class="cell-prompt input-prompt">In [9]:</div>
+            <div class="cell-prompt input-prompt">In [ ]:</div>
             <div class="cell-content">
                 <div class="input-area"><pre>df_unificado.head()</pre></div>
                 <div class="output-area">
                     <div class="output-wrapper">
-                        <div class="cell-prompt output-prompt">Out[9]:</div>
+                        <div class="cell-prompt output-prompt"></div>
                         <div class="output-content">
                             <div class="output-html"><div>
 <style scoped>
@@ -645,7 +645,7 @@ Total registros reales listos para el DW: 20550 filas.
             </div>
         </div>
         <div class="cell cell-code">
-            <div class="cell-prompt input-prompt">In [12]:</div>
+            <div class="cell-prompt input-prompt">In [ ]:</div>
             <div class="cell-content">
                 <div class="input-area"><pre>print("Ejecutando sentencias DDL para las estructuras del Modelo en Estrella...")
 
@@ -797,7 +797,7 @@ Aplicando optimizaciones lógicas a los índices...
             </div>
         </div>
         <div class="cell cell-code">
-            <div class="cell-prompt input-prompt">In [16]:</div>
+            <div class="cell-prompt input-prompt">In [ ]:</div>
             <div class="cell-content">
                 <div class="input-area"><pre>
 print("Limpiando registros residuales en las tablas antes de la carga...")
@@ -981,7 +981,7 @@ Total registros guardados físicamente: 21026 filas.
             </div>
         </div>
         <div class="cell cell-code">
-            <div class="cell-prompt input-prompt">In [17]:</div>
+            <div class="cell-prompt input-prompt">In [ ]:</div>
             <div class="cell-content">
                 <div class="input-area"><pre>
 print("1. Muestra de la Dimensión Histórica de Tiempo (Dim_Tiempo) - Primeros 5 meses:")
@@ -1248,40 +1248,40 @@ display(df_view_hechos)</pre></div>
   <tbody>
     <tr>
       <th>0</th>
-      <td>1655</td>
-      <td>Satyajit Ray</td>
+      <td>7147</td>
+      <td>Nicholas Ray</td>
       <td>General</td>
       <td>Desconocida</td>
       <td>True</td>
     </tr>
     <tr>
       <th>1</th>
-      <td>1671</td>
-      <td>Sunil Bannerjee</td>
+      <td>7469</td>
+      <td>Michel Hazanavicius</td>
       <td>General</td>
       <td>Desconocida</td>
       <td>True</td>
     </tr>
     <tr>
       <th>2</th>
-      <td>1681</td>
-      <td>Dianne Jackson</td>
+      <td>7507</td>
+      <td>Raju Murugan</td>
       <td>General</td>
       <td>Desconocida</td>
       <td>True</td>
     </tr>
     <tr>
       <th>3</th>
-      <td>1794</td>
-      <td>Drew Hodges</td>
+      <td>7517</td>
+      <td>Denis Villeneuve</td>
       <td>General</td>
       <td>Desconocida</td>
       <td>True</td>
     </tr>
     <tr>
       <th>4</th>
-      <td>1795</td>
-      <td>Matthew Whiteman</td>
+      <td>7651</td>
+      <td>Renae Smith Trevino</td>
       <td>General</td>
       <td>Desconocida</td>
       <td>True</td>
@@ -1332,51 +1332,67 @@ display(df_view_hechos)</pre></div>
     <tr>
       <th>0</th>
       <td>202605</td>
-      <td>Netflix</td>
-      <td>Laugh Out Loud</td>
-      <td>ZA</td>
+      <td>Prime Video</td>
+      <td>The Three Stooges</td>
+      <td>US</td>
       <td>Director Desconocido</td>
-      <td>7.0</td>
+      <td>8.6</td>
     </tr>
     <tr>
       <th>1</th>
       <td>202605</td>
-      <td>Netflix</td>
-      <td>The Ultimate Braai Master</td>
-      <td>ZA</td>
-      <td>Director Desconocido</td>
-      <td>8.1</td>
+      <td>Prime Video</td>
+      <td>The General</td>
+      <td>US</td>
+      <td>Clyde Bruckman</td>
+      <td>8.2</td>
     </tr>
     <tr>
       <th>2</th>
       <td>202605</td>
-      <td>Netflix</td>
-      <td>Material</td>
-      <td>ZA</td>
-      <td>Craig Freimond</td>
-      <td>7.1</td>
+      <td>Prime Video</td>
+      <td>The Best Years of Our Lives</td>
+      <td>US</td>
+      <td>William Wyler</td>
+      <td>8.1</td>
     </tr>
     <tr>
       <th>3</th>
       <td>202605</td>
-      <td>Netflix</td>
-      <td>Cold Harbour</td>
-      <td>ZA</td>
-      <td>Carey McKenzie</td>
-      <td>5.2</td>
+      <td>Prime Video</td>
+      <td>His Girl Friday</td>
+      <td>US</td>
+      <td>Howard Hawks</td>
+      <td>7.8</td>
     </tr>
     <tr>
       <th>4</th>
       <td>202605</td>
-      <td>Netflix</td>
-      <td>Queen Sono</td>
-      <td>ZA</td>
-      <td>Director Desconocido</td>
-      <td>5.9</td>
+      <td>Prime Video</td>
+      <td>In a Lonely Place</td>
+      <td>US</td>
+      <td>Nicholas Ray</td>
+      <td>7.9</td>
     </tr>
   </tbody>
 </table>
 </div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cell cell-code">
+            <div class="cell-prompt input-prompt">In [ ]:</div>
+            <div class="cell-content">
+                <div class="input-area"><pre>con.close()
+print("Candado de la Base de Datos liberado con éxito.")</pre></div>
+                <div class="output-area">
+                    <div class="output-wrapper">
+                        <div class="cell-prompt output-prompt"></div>
+                        <div class="output-content">
+                            <div class="output-stream">Candado de la Base de Datos liberado con éxito.
+</div>
                         </div>
                     </div>
                 </div>
