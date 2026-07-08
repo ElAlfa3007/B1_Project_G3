@@ -1,0 +1,51 @@
+Plataforma,Departamento_Formato,Categoria_Certificacion,Volumen_Contenido,Duracion_Media_Minutos
+Disney+,MOVIE,G,409,70.1
+Disney+,MOVIE,PG,356,86.5
+Disney+,MOVIE,Unrated,259,43.6
+Disney+,MOVIE,PG-13,102,105.0
+Disney+,SHOW,TV-G,94,19.9
+Disney+,SHOW,TV-PG,94,36.9
+Disney+,SHOW,Unrated,67,26.3
+Disney+,SHOW,TV-Y7,64,21.3
+Disney+,SHOW,TV-14,49,40.7
+Disney+,SHOW,TV-Y,45,19.5
+Disney+,SHOW,TV-MA,6,52.8
+HBO Max,MOVIE,Unrated,1089,81.0
+HBO Max,MOVIE,R,623,107.2
+HBO Max,MOVIE,PG-13,487,108.5
+HBO Max,SHOW,TV-MA,317,41.1
+HBO Max,MOVIE,PG,313,95.2
+HBO Max,SHOW,TV-14,156,34.9
+HBO Max,SHOW,Unrated,135,38.8
+HBO Max,SHOW,TV-PG,88,32.0
+HBO Max,MOVIE,G,84,92.7
+HBO Max,SHOW,TV-Y7,42,19.0
+HBO Max,SHOW,TV-G,21,22.0
+HBO Max,SHOW,TV-Y,20,16.1
+HBO Max,MOVIE,NC-17,7,99.7
+Netflix,MOVIE,Unrated,2411,95.0
+Netflix,SHOW,TV-MA,889,43.3
+Netflix,MOVIE,R,592,105.6
+Netflix,SHOW,TV-14,489,41.7
+Netflix,MOVIE,PG-13,484,108.1
+Netflix,SHOW,Unrated,258,40.8
+Netflix,MOVIE,PG,245,104.8
+Netflix,SHOW,TV-PG,196,36.0
+Netflix,MOVIE,G,130,92.3
+Netflix,SHOW,TV-Y7,128,22.3
+Netflix,SHOW,TV-Y,121,16.0
+Netflix,SHOW,TV-G,88,25.3
+Netflix,MOVIE,NC-17,17,92.1
+Prime Video,MOVIE,Unrated,5882,91.6
+Prime Video,MOVIE,R,1260,98.5
+Prime Video,SHOW,Unrated,677,36.0
+Prime Video,MOVIE,PG-13,609,100.8
+Prime Video,MOVIE,PG,593,101.1
+Prime Video,MOVIE,G,276,99.1
+Prime Video,SHOW,TV-MA,223,42.7
+Prime Video,SHOW,TV-14,201,39.1
+Prime Video,SHOW,TV-PG,101,36.5
+Prime Video,SHOW,TV-Y,94,18.1
+Prime Video,SHOW,TV-G,63,26.0
+Prime Video,SHOW,TV-Y7,58,22.5
+Prime Video,MOVIE,NC-17,14,80.3
