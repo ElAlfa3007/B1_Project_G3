@@ -41,7 +41,7 @@ El flujo de datos se divide en tres capas principales que garantizan la estabili
 ### 3. Dashboard 3: Detección de Problemas y Oportunidades (Gobernanza)
 * **Propósito:** Identificar desviaciones de calidad en el catálogo mediante métricas condicionales para la toma de decisiones críticas sobre directores.
 * **KPIs Clave:** Alertas de Baja Calidad, Oportunidades Élite, Rankings automáticos Top 10 y Bottom 10 de Directores.
-* **Lógica DAX Implementada:** Formato condicional automatizado por código hexadecimal basado en rendimiento matemático directo sobre el `Score_Promedio`.
+* **Lógica Visual Implementada:** Formato condicional nativo mediante **Reglas de Negocio por Valor de Texto** aplicadas directamente sobre la columna de Gobernanza, automatizando el semáforo ejecutivo (Rojo/Verde) sin recargar el modelo con medidas adicionales.
 * **Filtros Activos:** Filtros avanzados avanzados *Top N* acoplados al rendimiento del Director.
 
 ### 4. Dashboard Plus: Pestaña de Infraestructura y Rendimiento
