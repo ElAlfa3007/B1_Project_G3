@@ -65,12 +65,12 @@ El ecosistema de datos está diseñado bajo las siguientes capas operativas:
 
 - Extracción y Limpieza ([ETL_G3_BI](/core/ETL_G3_BI.ipynb)): Procesa los datasets crudos en input/, gestiona datos nulos, normaliza formatos e intercepta registros corruptos, registrándolos en bitacora_errores_etl.csv.
 
-- Repositorio Central [thewatchers_dw.db](core/thewatchers_dw.db): Base de datos implementada en DuckDB que almacena el modelo estrella (hechos y dimensiones) diseñado en [DW_G3_BI.ipynb](core\DW_G3_BI.ipynb).
+- Repositorio Central [thewatchers_dw.db](core/thewatchers_dw.db): Base de datos implementada en DuckDB que almacena el modelo estrella (hechos y dimensiones) diseñado en [DW_G3_BI.ipynb](core/DW_G3_BI.ipynb).
 
-- Capa de Consolidación [Extrac_dashboard_DW](dashboard/Extrac_dashboard_DW.ipynb): Consulta el DW de DuckDB y exporta los subconjuntos optimizados (dash_*.csv) que alimentan las visualizaciones finales de manera eficiente.
+- Capa de Consolidación [Extrac_dashboard_DW](Dashboard/Extrac_dashboard_DW.ipynb): Consulta el DW de DuckDB y exporta los subconjuntos optimizados (dash_*.csv) que alimentan las visualizaciones finales de manera eficiente.
 
 ## Documentación de los Dashboards en Power BI
-El archivo [Dashboards_G3](dashboard\Dashboards_G3.pbix) contiene cuatro pestañas analíticas interactivas:
+El archivo [Dashboards_G3](Dashboard\Dashboards_G3.pbix) contiene cuatro pestañas analíticas interactivas:
 
 1. **Visión Ejecutiva:** Monitorea la evolución temporal de 18 meses continuos *(Enero 2025 - Junio 2026)*, reflejando el volumen de títulos, score promedio global e inversión bruta del catálogo expuesto por región.
 
