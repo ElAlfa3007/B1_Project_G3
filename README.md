@@ -70,7 +70,7 @@ El ecosistema de datos está diseñado bajo las siguientes capas operativas:
 - Capa de Consolidación [Extrac_dashboard_DW](Dashboard/Extrac_dashboard_DW.ipynb): Consulta el DW de DuckDB y exporta los subconjuntos optimizados (dash_*.csv) que alimentan las visualizaciones finales de manera eficiente.
 
 ## Documentación de los Dashboards en Power BI
-El archivo [Dashboards_G3](Dashboard\Dashboards_G3.pbix) contiene cuatro pestañas analíticas interactivas:
+El archivo [Dashboards_G3](Dashboard/Dashboards_G3.pbix) contiene cuatro pestañas analíticas interactivas:
 
 1. **Visión Ejecutiva:** Monitorea la evolución temporal de 18 meses continuos *(Enero 2025 - Junio 2026)*, reflejando el volumen de títulos, score promedio global e inversión bruta del catálogo expuesto por región.
 
