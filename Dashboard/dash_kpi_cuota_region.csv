@@ -1,17 +1,290 @@
-Region_Mundial,Competidor_Activo,Volumen_Contenido_Instalado,Cuota_Participacion_Porcentaje
-Asia/Otros,Prime Video,2344.0,46.09
-Asia/Otros,Netflix,2324.0,45.69
-Asia/Otros,HBO Max,371.0,7.29
-Asia/Otros,Disney+,47.0,0.92
-Europa,Prime Video,1260.0,46.94
-Europa,Netflix,832.0,31.0
-Europa,HBO Max,510.0,19.0
-Europa,Disney+,82.0,3.06
-Latam,Netflix,312.0,62.9
-Latam,Prime Video,110.0,22.18
-Latam,HBO Max,66.0,13.31
-Latam,Disney+,8.0,1.61
-Norteamerica,Prime Video,6337.0,49.66
-Norteamerica,Netflix,2580.0,20.22
-Norteamerica,HBO Max,2435.0,19.08
-Norteamerica,Disney+,1408.0,11.03
+Region_Mundial,Pais,Competidor_Activo,Volumen_Contenido_Instalado,Cuota_Participacion_Porcentaje
+Asia/Otros,AE,Netflix,16.0,0.31
+Asia/Otros,AE,HBO Max,1.0,0.02
+Asia/Otros,AF,Prime Video,4.0,0.08
+Asia/Otros,AF,Netflix,2.0,0.04
+Asia/Otros,AF,HBO Max,1.0,0.02
+Asia/Otros,AL,Prime Video,1.0,0.02
+Asia/Otros,AN,Prime Video,1.0,0.02
+Asia/Otros,AT,Prime Video,10.0,0.2
+Asia/Otros,AT,Netflix,10.0,0.2
+Asia/Otros,AT,HBO Max,6.0,0.12
+Asia/Otros,AU,Prime Video,162.0,3.19
+Asia/Otros,AU,Netflix,79.0,1.55
+Asia/Otros,AU,HBO Max,17.0,0.33
+Asia/Otros,AU,Disney+,12.0,0.24
+Asia/Otros,BD,Netflix,3.0,0.06
+Asia/Otros,BD,Prime Video,2.0,0.04
+Asia/Otros,BE,Netflix,32.0,0.63
+Asia/Otros,BE,Prime Video,20.0,0.39
+Asia/Otros,BE,HBO Max,11.0,0.22
+Asia/Otros,BE,Disney+,1.0,0.02
+Asia/Otros,BG,Netflix,4.0,0.08
+Asia/Otros,BG,Prime Video,2.0,0.04
+Asia/Otros,BM,Prime Video,1.0,0.02
+Asia/Otros,BO,Prime Video,1.0,0.02
+Asia/Otros,BO,HBO Max,1.0,0.02
+Asia/Otros,BT,Netflix,1.0,0.02
+Asia/Otros,BW,Disney+,1.0,0.02
+Asia/Otros,BY,Netflix,1.0,0.02
+Asia/Otros,CD,Netflix,2.0,0.04
+Asia/Otros,CH,Prime Video,13.0,0.26
+Asia/Otros,CH,Netflix,4.0,0.08
+Asia/Otros,CH,HBO Max,3.0,0.06
+Asia/Otros,CI,Disney+,1.0,0.02
+Asia/Otros,CL,Netflix,16.0,0.31
+Asia/Otros,CL,Prime Video,8.0,0.16
+Asia/Otros,CL,HBO Max,5.0,0.1
+Asia/Otros,CL,Disney+,1.0,0.02
+Asia/Otros,CM,Netflix,2.0,0.04
+Asia/Otros,CM,Prime Video,1.0,0.02
+Asia/Otros,CN,Prime Video,134.0,2.63
+Asia/Otros,CN,Netflix,81.0,1.59
+Asia/Otros,CN,HBO Max,7.0,0.14
+Asia/Otros,CN,Disney+,3.0,0.06
+Asia/Otros,CR,Prime Video,2.0,0.04
+Asia/Otros,CU,Netflix,1.0,0.02
+Asia/Otros,CU,HBO Max,1.0,0.02
+Asia/Otros,CU,Prime Video,1.0,0.02
+Asia/Otros,CZ,Prime Video,13.0,0.26
+Asia/Otros,CZ,Netflix,7.0,0.14
+Asia/Otros,CZ,HBO Max,6.0,0.12
+Asia/Otros,DK,Netflix,19.0,0.37
+Asia/Otros,DK,Prime Video,13.0,0.26
+Asia/Otros,DK,HBO Max,7.0,0.14
+Asia/Otros,DK,Disney+,1.0,0.02
+Asia/Otros,DO,HBO Max,6.0,0.12
+Asia/Otros,DO,Prime Video,1.0,0.02
+Asia/Otros,DZ,Netflix,1.0,0.02
+Asia/Otros,DZ,HBO Max,1.0,0.02
+Asia/Otros,EE,Prime Video,1.0,0.02
+Asia/Otros,EG,Netflix,41.0,0.81
+Asia/Otros,EG,Prime Video,7.0,0.14
+Asia/Otros,EG,HBO Max,1.0,0.02
+Asia/Otros,FI,Prime Video,6.0,0.12
+Asia/Otros,FI,Netflix,5.0,0.1
+Asia/Otros,GE,Netflix,2.0,0.04
+Asia/Otros,GH,Netflix,3.0,0.06
+Asia/Otros,GL,Netflix,1.0,0.02
+Asia/Otros,GR,Prime Video,5.0,0.1
+Asia/Otros,GR,Netflix,1.0,0.02
+Asia/Otros,GR,Disney+,1.0,0.02
+Asia/Otros,GR,HBO Max,1.0,0.02
+Asia/Otros,GT,Netflix,1.0,0.02
+Asia/Otros,HK,Prime Video,50.0,0.98
+Asia/Otros,HK,Netflix,29.0,0.57
+Asia/Otros,HK,HBO Max,8.0,0.16
+Asia/Otros,HK,Disney+,1.0,0.02
+Asia/Otros,HR,Prime Video,1.0,0.02
+Asia/Otros,HR,HBO Max,1.0,0.02
+Asia/Otros,HR,Netflix,1.0,0.02
+Asia/Otros,HU,HBO Max,4.0,0.08
+Asia/Otros,HU,Prime Video,4.0,0.08
+Asia/Otros,HU,Netflix,3.0,0.06
+Asia/Otros,ID,Netflix,62.0,1.22
+Asia/Otros,ID,Prime Video,5.0,0.1
+Asia/Otros,ID,HBO Max,3.0,0.06
+Asia/Otros,IE,Prime Video,23.0,0.45
+Asia/Otros,IE,Netflix,12.0,0.24
+Asia/Otros,IE,HBO Max,3.0,0.06
+Asia/Otros,IL,Prime Video,21.0,0.41
+Asia/Otros,IL,Netflix,16.0,0.31
+Asia/Otros,IL,HBO Max,6.0,0.12
+Asia/Otros,IN,Prime Video,1096.0,21.55
+Asia/Otros,IN,Netflix,649.0,12.76
+Asia/Otros,IN,HBO Max,17.0,0.33
+Asia/Otros,IN,Disney+,4.0,0.08
+Asia/Otros,IO,Netflix,3.0,0.06
+Asia/Otros,IO,Prime Video,2.0,0.04
+Asia/Otros,IQ,Netflix,1.0,0.02
+Asia/Otros,IR,Prime Video,7.0,0.14
+Asia/Otros,IR,Netflix,1.0,0.02
+Asia/Otros,IS,Netflix,6.0,0.12
+Asia/Otros,IS,Prime Video,4.0,0.08
+Asia/Otros,JM,Prime Video,2.0,0.04
+Asia/Otros,JO,Netflix,3.0,0.06
+Asia/Otros,JO,Prime Video,1.0,0.02
+Asia/Otros,JP,Netflix,285.0,5.6
+Asia/Otros,JP,Prime Video,186.0,3.66
+Asia/Otros,JP,HBO Max,152.0,2.99
+Asia/Otros,JP,Disney+,5.0,0.1
+Asia/Otros,KE,Netflix,3.0,0.06
+Asia/Otros,KE,Prime Video,2.0,0.04
+Asia/Otros,KG,Netflix,1.0,0.02
+Asia/Otros,KH,Prime Video,1.0,0.02
+Asia/Otros,KH,Netflix,1.0,0.02
+Asia/Otros,KR,Netflix,231.0,4.54
+Asia/Otros,KR,Prime Video,72.0,1.42
+Asia/Otros,KR,HBO Max,2.0,0.04
+Asia/Otros,KR,Disney+,1.0,0.02
+Asia/Otros,KW,Netflix,7.0,0.14
+Asia/Otros,KZ,Prime Video,1.0,0.02
+Asia/Otros,LB,Netflix,26.0,0.51
+Asia/Otros,LB,Prime Video,3.0,0.06
+Asia/Otros,LT,Prime Video,1.0,0.02
+Asia/Otros,LU,Netflix,3.0,0.06
+Asia/Otros,LU,Prime Video,1.0,0.02
+Asia/Otros,LU,HBO Max,1.0,0.02
+Asia/Otros,LV,Prime Video,1.0,0.02
+Asia/Otros,Lebanon,Netflix,1.0,0.02
+Asia/Otros,MA,Netflix,2.0,0.04
+Asia/Otros,MA,Prime Video,1.0,0.02
+Asia/Otros,MN,Prime Video,3.0,0.06
+Asia/Otros,MT,Netflix,1.0,0.02
+Asia/Otros,MU,Netflix,1.0,0.02
+Asia/Otros,MY,Netflix,16.0,0.31
+Asia/Otros,MY,Prime Video,9.0,0.18
+Asia/Otros,NA,Netflix,1.0,0.02
+Asia/Otros,NG,Netflix,74.0,1.45
+Asia/Otros,NG,Prime Video,34.0,0.67
+Asia/Otros,NL,Netflix,27.0,0.53
+Asia/Otros,NL,Prime Video,18.0,0.35
+Asia/Otros,NL,HBO Max,2.0,0.04
+Asia/Otros,NL,Disney+,1.0,0.02
+Asia/Otros,NO,Netflix,16.0,0.31
+Asia/Otros,NO,Prime Video,15.0,0.29
+Asia/Otros,NO,HBO Max,4.0,0.08
+Asia/Otros,NP,Netflix,1.0,0.02
+Asia/Otros,NZ,Prime Video,27.0,0.53
+Asia/Otros,NZ,HBO Max,9.0,0.18
+Asia/Otros,NZ,Netflix,9.0,0.18
+Asia/Otros,NZ,Disney+,5.0,0.1
+Asia/Otros,PA,Prime Video,2.0,0.04
+Asia/Otros,PA,HBO Max,1.0,0.02
+Asia/Otros,PE,Netflix,9.0,0.18
+Asia/Otros,PE,HBO Max,1.0,0.02
+Asia/Otros,PE,Prime Video,1.0,0.02
+Asia/Otros,PF,Prime Video,1.0,0.02
+Asia/Otros,PH,Netflix,84.0,1.65
+Asia/Otros,PH,Prime Video,19.0,0.37
+Asia/Otros,PH,Disney+,2.0,0.04
+Asia/Otros,PH,HBO Max,1.0,0.02
+Asia/Otros,PK,Netflix,3.0,0.06
+Asia/Otros,PK,Prime Video,2.0,0.04
+Asia/Otros,PL,Netflix,41.0,0.81
+Asia/Otros,PL,HBO Max,8.0,0.16
+Asia/Otros,PL,Prime Video,8.0,0.16
+Asia/Otros,PL,Disney+,1.0,0.02
+Asia/Otros,PR,Prime Video,7.0,0.14
+Asia/Otros,PR,HBO Max,3.0,0.06
+Asia/Otros,PR,Netflix,2.0,0.04
+Asia/Otros,PS,Netflix,12.0,0.24
+Asia/Otros,PS,Prime Video,2.0,0.04
+Asia/Otros,PT,Prime Video,4.0,0.08
+Asia/Otros,PT,Netflix,4.0,0.08
+Asia/Otros,PT,HBO Max,2.0,0.04
+Asia/Otros,PY,Prime Video,1.0,0.02
+Asia/Otros,PY,Netflix,1.0,0.02
+Asia/Otros,QA,Netflix,4.0,0.08
+Asia/Otros,RO,HBO Max,7.0,0.14
+Asia/Otros,RO,Prime Video,6.0,0.12
+Asia/Otros,RO,Netflix,5.0,0.1
+Asia/Otros,RS,Prime Video,3.0,0.06
+Asia/Otros,RS,Netflix,2.0,0.04
+Asia/Otros,RU,Prime Video,39.0,0.77
+Asia/Otros,RU,Netflix,14.0,0.28
+Asia/Otros,RU,HBO Max,2.0,0.04
+Asia/Otros,RW,HBO Max,1.0,0.02
+Asia/Otros,SA,Netflix,12.0,0.24
+Asia/Otros,SE,Netflix,20.0,0.39
+Asia/Otros,SE,HBO Max,17.0,0.33
+Asia/Otros,SE,Prime Video,14.0,0.28
+Asia/Otros,SE,Disney+,1.0,0.02
+Asia/Otros,SG,Netflix,23.0,0.45
+Asia/Otros,SG,HBO Max,5.0,0.1
+Asia/Otros,SG,Prime Video,3.0,0.06
+Asia/Otros,SG,Disney+,1.0,0.02
+Asia/Otros,SI,Prime Video,1.0,0.02
+Asia/Otros,SK,Prime Video,7.0,0.14
+Asia/Otros,SN,HBO Max,1.0,0.02
+Asia/Otros,SN,Netflix,1.0,0.02
+Asia/Otros,SO,Prime Video,1.0,0.02
+Asia/Otros,SU,HBO Max,10.0,0.2
+Asia/Otros,SU,Prime Video,6.0,0.12
+Asia/Otros,SU,Netflix,1.0,0.02
+Asia/Otros,SUHH,Disney+,1.0,0.02
+Asia/Otros,SV,Prime Video,1.0,0.02
+Asia/Otros,SY,Prime Video,1.0,0.02
+Asia/Otros,SY,Netflix,1.0,0.02
+Asia/Otros,SZ,Prime Video,1.0,0.02
+Asia/Otros,TC,Prime Video,1.0,0.02
+Asia/Otros,TH,Netflix,33.0,0.65
+Asia/Otros,TH,Prime Video,21.0,0.41
+Asia/Otros,TN,Netflix,1.0,0.02
+Asia/Otros,TN,Prime Video,1.0,0.02
+Asia/Otros,TR,Netflix,85.0,1.67
+Asia/Otros,TR,Prime Video,5.0,0.1
+Asia/Otros,TR,HBO Max,2.0,0.04
+Asia/Otros,TT,Prime Video,1.0,0.02
+Asia/Otros,TW,Netflix,63.0,1.24
+Asia/Otros,TW,Prime Video,9.0,0.18
+Asia/Otros,TW,HBO Max,6.0,0.12
+Asia/Otros,TZ,Netflix,4.0,0.08
+Asia/Otros,UA,Prime Video,6.0,0.12
+Asia/Otros,UA,Netflix,3.0,0.06
+Asia/Otros,UG,Prime Video,1.0,0.02
+Asia/Otros,UY,Netflix,3.0,0.06
+Asia/Otros,UY,Prime Video,3.0,0.06
+Asia/Otros,United States of America,Prime Video,2.0,0.04
+Asia/Otros,VE,Prime Video,6.0,0.12
+Asia/Otros,VE,HBO Max,1.0,0.02
+Asia/Otros,VE,Netflix,1.0,0.02
+Asia/Otros,VN,Prime Video,5.0,0.1
+Asia/Otros,VN,Netflix,3.0,0.06
+Asia/Otros,XC,HBO Max,3.0,0.06
+Asia/Otros,XC,Prime Video,2.0,0.04
+Asia/Otros,XK,Prime Video,2.0,0.04
+Asia/Otros,XX,Prime Video,120.0,2.36
+Asia/Otros,XX,Netflix,23.0,0.45
+Asia/Otros,XX,HBO Max,10.0,0.2
+Asia/Otros,XX,Disney+,1.0,0.02
+Asia/Otros,YU,Prime Video,5.0,0.1
+Asia/Otros,ZA,Netflix,38.0,0.75
+Asia/Otros,ZA,Prime Video,24.0,0.47
+Asia/Otros,ZA,HBO Max,3.0,0.06
+Asia/Otros,ZA,Disney+,2.0,0.04
+Asia/Otros,ZW,Netflix,1.0,0.02
+Europa,DE,Prime Video,106.0,3.95
+Europa,DE,Netflix,92.0,3.43
+Europa,DE,HBO Max,60.0,2.24
+Europa,DE,Disney+,8.0,0.3
+Europa,ES,Netflix,182.0,6.78
+Europa,ES,Prime Video,86.0,3.2
+Europa,ES,HBO Max,42.0,1.56
+Europa,ES,Disney+,2.0,0.07
+Europa,FR,Prime Video,171.0,6.37
+Europa,FR,Netflix,170.0,6.33
+Europa,FR,HBO Max,116.0,4.32
+Europa,FR,Disney+,21.0,0.78
+Europa,GB,Prime Video,797.0,29.69
+Europa,GB,Netflix,318.0,11.85
+Europa,GB,HBO Max,251.0,9.35
+Europa,GB,Disney+,50.0,1.86
+Europa,IT,Prime Video,100.0,3.73
+Europa,IT,Netflix,70.0,2.61
+Europa,IT,HBO Max,41.0,1.53
+Europa,IT,Disney+,1.0,0.04
+Latam,AR,Netflix,59.0,11.9
+Latam,AR,Prime Video,17.0,3.43
+Latam,AR,HBO Max,13.0,2.62
+Latam,AR,Disney+,4.0,0.81
+Latam,BR,Netflix,96.0,19.35
+Latam,BR,Prime Video,34.0,6.85
+Latam,BR,HBO Max,18.0,3.63
+Latam,BR,Disney+,1.0,0.2
+Latam,CO,Netflix,46.0,9.27
+Latam,CO,Prime Video,7.0,1.41
+Latam,CO,HBO Max,4.0,0.81
+Latam,EC,HBO Max,1.0,0.2
+Latam,MX,Netflix,111.0,22.38
+Latam,MX,Prime Video,52.0,10.48
+Latam,MX,HBO Max,30.0,6.05
+Latam,MX,Disney+,3.0,0.6
+Norteamerica,CA,Prime Video,437.0,3.42
+Norteamerica,CA,Netflix,187.0,1.47
+Norteamerica,CA,HBO Max,52.0,0.41
+Norteamerica,CA,Disney+,35.0,0.27
+Norteamerica,US,Prime Video,5900.0,46.24
+Norteamerica,US,Netflix,2393.0,18.75
+Norteamerica,US,HBO Max,2383.0,18.68
+Norteamerica,US,Disney+,1373.0,10.76
